@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-inter), sans-serif;
+    background: #fbf8f4;
+    color: #1e1e1b;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-cormorant), serif;
+}
+
+* {
+    border-color: rgba(207, 196, 180, 0.5);
+}
